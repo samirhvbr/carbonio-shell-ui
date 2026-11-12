@@ -19,6 +19,16 @@ const PrimaryColorComponent = (): React.JSX.Element => {
 };
 
 describe('Use get primary color', () => {
+	it('uses the Blue3 dark color when no domain color is configured', async () => {
+		useLoginConfigStore.setState({ loaded: true });
+		useAccountStore.setState(
+			produce((state) => {
+				state.settings.prefs.carbonioPrefDarkMode = 'enabled';
+			})
+		);
+		setup(<PrimaryColorComponent />);
+		expect(await screen.findByText('color: #29abe2')).toBeVisible();
+	});
 	it('should return the carbonioWebUiPrimaryColor config when available and dark mode is disabled', async () => {
 		const localStorageColor = '#aabbaa';
 		const mockUseLocalStorage = vi.spyOn(useLocalStorage, 'useLocalStorage');
@@ -166,7 +176,7 @@ describe('Use get primary color', () => {
 		).toBeVisible();
 	});
 
-	it('should use localStore color as fallback until configs are received and return undefined if carbonioWebUiPrimaryColor is not received', async () => {
+	it('should use the Blue3 default after configs are received without a primary color', async () => {
 		const localStorageColor = '#aabbaa';
 		const mockUseLocalStorage = vi.spyOn(useLocalStorage, 'useLocalStorage');
 
@@ -192,8 +202,8 @@ describe('Use get primary color', () => {
 			);
 		});
 		expect(
-			await screen.findByText(`color: undefined`),
-			'the primary color should be undefined when no primary color config is received'
+			await screen.findByText(`color: #0071bc`),
+			'the Blue3 primary color should replace the cached color when no color is configured'
 		).toBeVisible();
 	});
 });

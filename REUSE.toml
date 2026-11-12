@@ -22,3 +22,9 @@ path = "assets/**"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2021 Zextras <https://www.zextras.com>"
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
+
+[[annotations]]
+path = ["assets/blue3-marca.png", "assets/blue3-marca-branca.png", "assets/blue3-simbolo.png", "assets/favicon.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Blue3"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0"

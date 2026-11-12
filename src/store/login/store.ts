@@ -29,7 +29,7 @@ export const useLoginConfigStore = create<LoginConfigStore>()(() => ({
 	loaded: false,
 	isCarbonioCE: undefined,
 	// setup defaults for fields which does not depend on dark mode
-	carbonioWebUiTitle: 'Carbonio Client',
+	carbonioWebUiTitle: 'Blue3',
 	// default to png because this icon is used also in notification, and svg are not supported there
 	carbonioWebUiFavicon: `${BASE_PATH}favicon.png`
 }));

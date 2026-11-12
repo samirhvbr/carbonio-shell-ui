@@ -62,7 +62,7 @@ describe('Setting sidebar', () => {
 		expect(
 			window.getComputedStyle(itemEl).backgroundColor,
 			'the selected view item should have highlight blue background'
-		).toBe('rgb(213, 227, 246)');
+		).toBe('rgb(138, 206, 254)');
 	});
 	it('should highlight selected subsection item with blue background when expanded', async () => {
 		const settingsGeneralView: SettingsView = {
@@ -94,7 +94,7 @@ describe('Setting sidebar', () => {
 		expect(
 			window.getComputedStyle(subSectionItemEl).backgroundColor,
 			'the selected subsection item should have highlight blue background'
-		).toBe('rgb(213, 227, 246)');
+		).toBe('rgb(138, 206, 254)');
 	});
 	it('should highlight selected item with blue background when collapsed', () => {
 		const settingsGeneralView: SettingsView = {
@@ -114,7 +114,7 @@ describe('Setting sidebar', () => {
 		expect(
 			window.getComputedStyle(button).backgroundColor,
 			'the selected collapsed button should have highlight blue background'
-		).toBe('rgb(213, 227, 246)');
+		).toBe('rgb(138, 206, 254)');
 	});
 	it('should not highlight unselected item when collapsed', () => {
 		const settingsGeneralView: SettingsView = {

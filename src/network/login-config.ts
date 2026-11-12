@@ -18,7 +18,12 @@ export const loginConfig = (): Promise<void> =>
 			throw new Error(`${response.status}: ${response.statusText}`);
 		})
 		.then((data: LoginConfigStore) => {
-			useLoginConfigStore.setState({ ...data, isCarbonioCE: false });
+			useLoginConfigStore.setState({
+				...data,
+				carbonioWebUiTitle: data.carbonioWebUiTitle || 'Blue3',
+				carbonioWebUiFavicon: data.carbonioWebUiFavicon || `${BASE_PATH}favicon.png`,
+				isCarbonioCE: false
+			});
 		})
 		.catch(() => {
 			useLoginConfigStore.setState({ isCarbonioCE: true });

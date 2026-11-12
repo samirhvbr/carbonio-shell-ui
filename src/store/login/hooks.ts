@@ -8,7 +8,8 @@ import { useMemo } from 'react';
 
 import type { FeatureFlags } from './store';
 import { useLoginConfigStore } from './store';
-import DefaultLogo from '../../../assets/carbonio.svg';
+import DefaultDarkLogo from '../../../assets/blue3-marca-branca.png';
+import DefaultLogo from '../../../assets/blue3-marca.png';
 import { useDarkMode } from '../../dark-mode/use-dark-mode';
 
 export function useLogo(): string | React.ComponentType {
@@ -19,9 +20,9 @@ export function useLogo(): string | React.ComponentType {
 
 	return useMemo(() => {
 		if (darkModeEnabled) {
-			return carbonioWebUiDarkAppLogo ?? carbonioWebUiAppLogo ?? DefaultLogo;
+			return carbonioWebUiDarkAppLogo || carbonioWebUiAppLogo || DefaultDarkLogo;
 		}
-		return carbonioWebUiAppLogo ?? carbonioWebUiDarkAppLogo ?? DefaultLogo;
+		return carbonioWebUiAppLogo || carbonioWebUiDarkAppLogo || DefaultLogo;
 	}, [carbonioWebUiDarkAppLogo, carbonioWebUiAppLogo, darkModeEnabled]);
 }
 

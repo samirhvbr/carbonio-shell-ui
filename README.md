@@ -7,6 +7,8 @@ SPDX-License-Identifier: AGPL-3.0-only
   <h1>Carbonio Shell UI</h1>
 </div>
 
+This is the Blue3 fork. See [Blue3 branding](BLUE3-BRANDING.md) for defaults and configuration precedence.
+
 The main Carbonio Web Client interface
 
 <p align="center">

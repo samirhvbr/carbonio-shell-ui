@@ -44,7 +44,7 @@ export function useGetPrimaryColor(): string | undefined {
 				localStorageLastPrimary.dark
 			);
 		}
-		return undefined;
+		return darkModeEnabled ? '#29abe2' : '#0071bc';
 	}, [
 		carbonioWebUiDarkPrimaryColor,
 		carbonioWebUiPrimaryColor,
