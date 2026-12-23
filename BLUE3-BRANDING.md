@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-only
 # Blue3 branding in this fork
 
 This fork uses Blue3 as its default identity for the web-client header logo, browser title, notification/favicon icon and light/dark primary colors.
-It is based on [Zextras/carbonio-shell-ui](https://github.com/zextras/carbonio-shell-ui) at `578f68b00220b149df5b8540270d0d3bd999586f`.
+It is based on [Zextras/carbonio-shell-ui](https://github.com/zextras/carbonio-shell-ui) at `83eada873dc412f26524a32c477486cc4a980828`.
 Carbonio protocol names, package identifiers, copyright notices and upstream attribution are retained.
 
 The bundled PNGs are the existing Blue3 wordmark and symbol, copied without modification
